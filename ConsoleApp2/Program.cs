@@ -12,6 +12,8 @@
 
             homeTheater.WatchMovie("Гарри Поттер и принц-полукровка");
             homeTheater.EndMovie();
+
+            TEST!!!
         }
     }
 }
